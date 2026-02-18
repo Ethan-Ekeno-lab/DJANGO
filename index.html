@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>home - dukadufu</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'static/css/index.css' %}">
+
+    <style>
+h1 {
+    color: #035569;
+    font-size: 2em;
+    text-align: center;
+}           
+p {
+    color: #026154;
+    font-size: 1.2em;
+    text-align: center;
+    margin-top: 10px;
+}       
+h2 {
+    color: #035569;
+    font-size: 1.5em;
+    text-align: center;
+    margin-top: 20px;
+}   
+body {
+    background-color: #141313;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}   
+    
+    </style>
+</head>
+<body>
+<h1>Welcome to Dukadufu</h1>
+<a href="{% url 'products' %}">View Products</a>
+<a href="{% url 'services' %}">View Services</a>
+
+
+
+
+
+<p>Your one-stop shop for all your needs!</p>
+<p>Explore our wide range of products and find exactly what you're looking for.</p>
+<h2>Featured Products</h2>
+<p> an assortment of high-quality items for every need.</p>
+<img src="{% static 'assets/head.jpeg'%}" alt="">
+
+
+
+
+</body>
+</html>

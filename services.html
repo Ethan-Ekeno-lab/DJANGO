@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'bootstrap/css/bootstrap.min.css' %}">
+    <script src="{% static 'bootstrap/js/bootstrap.min.js' %}"></script>
+    <style>
+        body {
+            background-color: #141313;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            color: #035569;
+            font-size: 2em;
+            text-align: center;
+        }
+        p {
+            color: #026154;
+            font-size: 1.2em;
+            text-align: center;
+            margin-top: 10px;
+        }
+        .btn-highlight {
+            background-color: #035569;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1em;
+            cursor: pointer;
+        }
+        .btn-highlight:hover {
+            background-color: #026154;
+        }
+    </style>
+</head>
+<body>
+    <a href="{% url 'home' %}">Back to Home</a>
+    <a href="{% url 'products' %}">to Products</a>
+    <h1 class="text-center text-primary">Our Services</h1>
+    <p class="text-center">We offer a wide range of services tailored to meet your specific needs and requirements.
+
+    </p>
+    <p class="text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi qui quidem perspiciatis quibusdam ex rem aliquid, adipisci natus itaque animi voluptatibus maiores perferendis illum accusantium totam. Consectetur saepe quo ad?</p>
+ <button class="btn btn-primary btn-highlight">Learn More</button>
+
+
+</body>
+</html>

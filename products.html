@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>products page</title>
+    {%load static %}
+    <link rel="stylesheet" href="{% static 'css/products.css' %}">
+<a href="{% url 'home' %}">Back to Home</a>
+<a href="{% url 'services' %}">to Services</a>
+
+
+
+
+
+
+    <style>
+        h1 {
+            color: #035569;
+            font-size: 2em;
+            text-align: center;
+        }
+        p {
+            color: #026154;
+            font-size: 1.2em;
+            text-align: center;
+            margin-top: 10px;
+        }
+        body {            background-color: #141313;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+
+
+
+
+
+
+
+
+
+    </style>
+
+
+
+</head>
+<body>
+<h1>Our Products</h1>
+<p>Discover our wide range of high-quality products designed to meet all your needs.</p>
+<h1>a variety of products</h1>
+<p>Explore our diverse selection of items, each carefully chosen for quality and value.</p>
+<img src="{% static 'assets/2.jpeg' %}" alt="">
+</body>
+</html>
